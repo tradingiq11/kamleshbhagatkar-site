@@ -2,9 +2,12 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
   <title>Kamlesh Bhagatkar: articles</title><link>https://kamleshbhagatkar.com/</link>
   <atom:link href="https://kamleshbhagatkar.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sat, 28 Nov 2026 07:00:00 +0530</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 07:00:00 +0530</lastBuildDate>
   <description>Geopolitics and current affairs from Nagpur, by politician, author and geopolitical analyst Kamlesh Bhagatkar.</description>
   <language>en-in</language>
+  <item><title>A Bigger House for a Bigger India: Why the Delimitation Bill Deserves Support</title><link>https://kamleshbhagatkar.com/articles/2026-11-30-delimitation-bill-bigger-house.html</link><guid>https://kamleshbhagatkar.com/articles/2026-11-30-delimitation-bill-bigger-house.html</guid>
+    <pubDate>Mon, 30 Nov 2026 07:00:00 +0530</pubDate>
+    <category>Current Affairs</category><description>Delimitation Bill 2026: equal 50% growth for every state, a seat balance frozen till 2051 and one-third of seats for women. Parliament should pass it.</description></item>
   <item><title>RBI&#x27;s Final Money Mule Rules: When Your Bank Can Put a Debit Hold, and for How Long</title><link>https://kamleshbhagatkar.com/articles/2026-11-28-rbi-money-mule-debit-hold-rules.html</link><guid>https://kamleshbhagatkar.com/articles/2026-11-28-rbi-money-mule-debit-hold-rules.html</guid>
     <pubDate>Sat, 28 Nov 2026 07:00:00 +0530</pubDate>
     <category>Current Affairs</category><description>RBI&#x27;s final rules let banks place temporary debit holds on suspected money mule accounts, with seven-day deadlines and a 31st-day release rule.</description></item>
@@ -92,7 +95,4 @@
   <item><title>SIM Binding for WhatsApp and Telegram: What Changes on 1 January</title><link>https://kamleshbhagatkar.com/articles/2026-11-17-sim-binding-messaging-apps-india.html</link><guid>https://kamleshbhagatkar.com/articles/2026-11-17-sim-binding-messaging-apps-india.html</guid>
     <pubDate>Tue, 17 Nov 2026 07:00:00 +0530</pubDate>
     <category>Current Affairs</category><description>From 1 January 2027, messaging apps in India must stay tied to the SIM in your phone. Why the government wants it, and what it costs.</description></item>
-  <item><title>India and Egypt Agree to Explore a Trade Pact. The $12 Billion Test</title><link>https://kamleshbhagatkar.com/articles/2026-11-17-india-egypt-trade-pact-talks.html</link><guid>https://kamleshbhagatkar.com/articles/2026-11-17-india-egypt-trade-pact-talks.html</guid>
-    <pubDate>Tue, 17 Nov 2026 07:00:00 +0530</pubDate>
-    <category>Geopolitics</category><description>India and Egypt will study a preferential or free trade agreement. Trade is recovering, but an old $12 billion target is still out of reach.</description></item>
 </channel></rss>
