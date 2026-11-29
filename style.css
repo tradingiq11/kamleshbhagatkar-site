@@ -387,3 +387,10 @@ footer a:hover{color:#fff}
 @media(max-width:640px){.wptoc ol{columns:1}}
 .sig{display:block;width:220px;max-width:60%;height:auto}
 .quote .sig{margin:6px auto 0}
+/* newspaper-edition tabs on an article (clippings: in front matter) */
+.clips{margin:0 0 36px}.clips figcaption{font:600 15px var(--cond);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px}
+.clips input{position:absolute;opacity:0}.clips label{display:inline-block;padding:6px 14px;margin:0 6px 10px 0;border:1px solid var(--line);cursor:pointer;font-size:16px}
+.clips input:checked+label{background:var(--red);border-color:var(--red);color:#fff}.clips input:focus-visible+label{outline:2px solid var(--gold)}
+.clip{display:none}.clip img{display:block;width:100%;height:auto;box-shadow:0 10px 28px rgba(0,0,0,.18)}
+#clip-en:checked~.clip-en,#clip-hi:checked~.clip-hi,#clip-mr:checked~.clip-mr{display:block}
+.prose>.clips+p:first-letter{float:left;font:700 64px/.85 var(--cond);color:var(--red);margin:6px 10px 0 0}

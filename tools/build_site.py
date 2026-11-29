@@ -19,6 +19,7 @@ Article file format (content/articles/<slug>.md):
     place: New Delhi                 (optional; Indian city marked on Current Affairs / Defence maps)
     updated: 2026-11-12              (optional; the date an article was last changed, for Google)
     essay: yes                       (optional; personal essays may skip the Sources list)
+    clippings: name                  (optional; newspaper tabs from images/articles/<name>-en/-hi/-mr.webp)
     ---
     Body in simple Markdown: paragraphs, ## headings, - lists, > quotes, *italic*, **bold**, [text](https://url).
     End with a "## Sources" list of links.
@@ -354,6 +355,19 @@ def share_bar(a):
     return f'<p class="share"><span>Share</span>{items}{copy}</p>'
 
 
+def clippings(a):
+    """Newspaper-edition tabs (CSS-only radios, no JS under the CSP) from images/articles/<name>-{en,hi,mr}.webp."""
+    # shortcut: languages fixed to English, Hindi, Marathi; make them a front-matter list if another set is ever needed
+    name = a.get("clippings")
+    if not name:
+        return ""
+    langs = [("en", "English"), ("hi", "हिंदी"), ("mr", "मराठी")]
+    tabs = "".join(f'<input type="radio" name="clip" id="clip-{c}"{" checked" if i == 0 else ""}><label for="clip-{c}">{n}</label>' for i, (c, n) in enumerate(langs))
+    figs = "".join(f'<a class="clip clip-{c}" href="../images/articles/{esc(name)}-{c}.webp" target="_blank" rel="noopener">'
+                   f'<img src="../images/articles/{esc(name)}-{c}.webp" alt="Newspaper edition of this article in {n}" width="1800" height="1440" loading="lazy"></a>' for c, n in langs)
+    return f'<figure class="clips"><figcaption>Read the newspaper edition <span style="text-transform:none;font-weight:400">(tap to enlarge)</span></figcaption>{tabs}{figs}</figure>\n\n'
+
+
 for a in ARTS:
     og = BASE + f"images/og/{a['slug']}.png"
     ld = json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": a["title"], "description": a["description"],
@@ -366,7 +380,7 @@ for a in ARTS:
         page_title=esc(a["page_title"]),
         title=esc(a["title"]), desc=esc(a["description"]), url=a["url"], og_image=og, base=BASE, date=a["date"], modified=esc(a.get("updated", a["date"])), fonts=FONTS,
         ld=ld, cat=esc(a["category"]), nice_date=nice(a["date_obj"]), mins=max(1, round(a["words"] / 220)),
-        slug=a["slug"], icon=ICON, body=a["body"], author_box=AUTHOR_BOX, year=a["date_obj"].year, share=share_bar(a)))
+        slug=a["slug"], icon=ICON, body=clippings(a) + a["body"], author_box=AUTHOR_BOX, year=a["date_obj"].year, share=share_bar(a)))
 
 # ---------------------------------------------------------------- cards (home + archive)
 def card(a, prefix):
