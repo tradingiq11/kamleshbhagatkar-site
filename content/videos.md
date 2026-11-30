@@ -7,6 +7,8 @@ One video per line, newest first, starting with "- " at the very start of the li
 Short links (https://youtu.be/VIDEO_ID) and Shorts links also work.
 Lines that do not start with "- " are ignored.
 
+- 2026-11-30 | परिसीमन विधेयक: 543 से 850 तक, बड़ी लोकसभा — कमलेश भगतकर #shorts | https://www.youtube.com/shorts/HU6zINV13Dw
+- 2026-11-30 | परिसीमन विधेयक: बड़े भारत के लिए, बड़ी लोकसभा — कमलेश भगतकर | https://www.youtube.com/watch?v=JXV0D50rMLU
 - 2026-11-27 | मैं सिखाने गया था, सीखकर लौटा — Guest Lecture, Wainganga College Nagpur #shorts | https://www.youtube.com/shorts/UrFfJI7vGTo
 - 2026-11-27 | काकड़ीघाट: स्वामी विवेकानंद की तपोस्थली — Kakrighat Dham — Kamlesh Bhagatkar #shorts | https://www.youtube.com/shorts/0N1nMcP78BE
 - 2026-11-26 | ॐ नमो नारायणाय — तिरुमला दर्शन — कमलेश भगतकर #shorts | https://www.youtube.com/shorts/Y65dZyLMUcw
