@@ -7,6 +7,7 @@ One video per line, newest first, starting with "- " at the very start of the li
 Short links (https://youtu.be/VIDEO_ID) and Shorts links also work.
 Lines that do not start with "- " are ignored.
 
+- 2026-11-30 | राहुल गांधी: भारत का असली अट्टपन — परिसीमन विधेयक 2026 — कमलेश भगतकर | https://www.youtube.com/watch?v=q3KtJy75aDc
 - 2026-11-30 | परिसीमन विधेयक: 543 से 850 तक, बड़ी लोकसभा — कमलेश भगतकर #shorts | https://www.youtube.com/shorts/HU6zINV13Dw
 - 2026-11-30 | परिसीमन विधेयक: बड़े भारत के लिए, बड़ी लोकसभा — कमलेश भगतकर | https://www.youtube.com/watch?v=JXV0D50rMLU
 - 2026-11-27 | मैं सिखाने गया था, सीखकर लौटा — Guest Lecture, Wainganga College Nagpur #shorts | https://www.youtube.com/shorts/UrFfJI7vGTo
