@@ -3,7 +3,7 @@ title: India Holds Third Place in the Asia Power Index 2026. What the Scorecard 
 seo_title: Asia Power Index 2026: India Third, What It Means
 date: 2026-12-03
 category: Geopolitics
-summary: Asia Power Index 2026 ranks India third at 40.5 as the US lead over China shrinks to 5.3 points. Where Bharat gained and where it slipped.
+summary: Asia Power Index 2026: India third at 40.5 as the US lead over China shrinks to 5.3 points. Where Bharat gained and where it slipped.
 countries: USA, China, Japan
 ---
 India is the third most powerful country in Asia for the third year running, according to the Asia Power Index 2026 published by Australia's Lowy Institute on 22 November. India's overall score rose to 40.5 points, from 40 in 2025 and 39.1 in 2024, the year it overtook Japan for third place. The United States is still first with 78.9 points and China second with 73.6. Japan and Russia complete the top five, and Australia is sixth.
