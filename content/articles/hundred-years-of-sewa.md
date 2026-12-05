@@ -2,6 +2,7 @@
 title: A Hundred Years of Sewa: What I Learnt Writing About the RSS
 date: 2026-11-09
 category: RSS at 100
+description: What a century of the RSS teaches about sewa: how an organisation with no salaries and no glamour kept going for a hundred years.
 summary: How an organisation with no salaries and no glamour kept going for a century.
 image: images/kamlesh-bhagatkar-speaking.jpg
 image_position: 50% 30%

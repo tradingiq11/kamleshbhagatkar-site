@@ -22,3 +22,37 @@ It is told in six parts, from the boy who left home to the leader of a state of 
 - **Part Three:** The Iron Decisions
 - **Part Four:** The Builder
 - **Part Six:** From Uttar Pradesh to Bharat
+
+## Chapters
+
+The book has twenty-eight chapters and an epilogue.
+
+- The Boy Who Walked Away
+- The School of the Math
+- The Youngest in the House
+- The Voice of Purvanchal
+- The Ungovernable State
+- The Surprise Choice
+- The First Hundred Days
+- Zero Tolerance
+- Bikru
+- The End of the Mafia Era
+- The Bulldozer
+- Safe Streets
+- The Expressway State
+- Open for Business
+- The Trillion-Dollar Ambition
+- The Last Mile
+- The Disease He Refused to Forget
+- Trial by Pandemic
+- Ayodhya
+- Kashi and the Pilgrim Economy
+- Mahakumbh 2025
+- Unapologetic
+- The Second Mandate
+- The Uttar Pradesh Model
+- A Leader Beyond One State
+- A New Indian Confidence
+- The Strength Bharat Needs
+- The Road to 2047
+- Epilogue: The Road Ahead

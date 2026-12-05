@@ -5,7 +5,7 @@ seo_title: The Bharat Doctrine: Book on India's Foreign Policy
 id: bharat-doctrine
 status: Coming soon
 date: 2026-11-29
-summary: The Bharat Doctrine by Kamlesh Bhagatkar: how India's foreign policy changed between 2014 and 2026, from the neighbourhood to the great powers and the Global South.
+summary: The Bharat Doctrine by Kamlesh Bhagatkar: how India's foreign policy changed from 2014 to 2026, across the neighbourhood, the great powers and the Global South.
 cover: images/bharat-doctrine.webp
 cover_size: 800x1200
 cover_alt: Cover of The Bharat Doctrine: How India Rewrote Its Place in the World, 2014–2026 by Kamlesh Bhagatkar, showing Narendra Modi beside a globe with India marked in gold
@@ -23,3 +23,29 @@ The book draws on official records, treaty texts, parliamentary debates and publ
 - **Part Three:** The Great Powers
 - **Part Four:** The Instruments
 - **Part Five:** The Voice
+
+## Chapters
+
+The book has twenty chapters and an epilogue.
+
+- The Inheritance
+- The Swearing-In
+- The Method
+- The End of Restraint
+- The Line in the Snow
+- Neighbourhood First
+- The Blue Chakra
+- The Hesitations of History
+- Not an Era of War
+- Four Democracies and an Open Sea
+- Partners of Choice
+- West of the Arabian Sea
+- Arms and the Nation
+- First Responder
+- Bringing Them Home
+- Uniting Partners with India
+- The Gift of an Ancient Tradition
+- The Table at Bharat Mandapam
+- The Unfinished Task
+- The Seat at the Table
+- Epilogue: Viksit Bharat 2047 and the World

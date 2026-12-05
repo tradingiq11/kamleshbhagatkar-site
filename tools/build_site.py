@@ -420,10 +420,10 @@ ARCHIVE = f"""<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Articles | Kamlesh Bhagatkar</title>
+<title>Articles on Geopolitics and Bharat | Kamlesh Bhagatkar</title>
 <meta name="description" content="Articles by Kamlesh Bhagatkar, politician, author and geopolitical analyst from Nagpur, on geopolitics, current affairs, defence and Bharat.">
 <link rel="canonical" href="{BASE}articles/">
-{social("Articles | Kamlesh Bhagatkar", "Articles by Kamlesh Bhagatkar on geopolitics, current affairs, defence and Bharat.", BASE + "articles/")}
+{social("Articles on Geopolitics and Bharat | Kamlesh Bhagatkar", "Articles by Kamlesh Bhagatkar on geopolitics, current affairs, defence and Bharat.", BASE + "articles/")}
 <link rel="alternate" type="application/rss+xml" title="Kamlesh Bhagatkar: articles" href="{BASE}feed.xml">
 {FONTS}
 <link rel="stylesheet" href="../style.css">
@@ -529,7 +529,7 @@ def wp_cover(w, prefix):
     img = f"images/whitepapers/{w['slug']}.jpg"  # real cover (page 1 of the PDF) when present, else the text cover
     if (SITE / img).exists():
         return (f'<a class="wpcover wpimg" href="{prefix}whitepapers/{w["slug"]}.html" tabindex="-1" aria-hidden="true">'
-                f'<img src="{prefix}{img}" alt="" width="800" height="1132" loading="lazy"></a>')  # shortcut: A4 cover from pdftoppm at 800 wide; read the real size if a paper is ever not A4
+                f'<img src="{prefix}{img}" alt="Cover of the whitepaper {esc(w["title"])}" width="800" height="1132" loading="lazy"></a>')  # shortcut: A4 cover from pdftoppm at 800 wide; read the real size if a paper is ever not A4
     return (f'<a class="wpcover" href="{prefix}whitepapers/{w["slug"]}.html" tabindex="-1" aria-hidden="true">'
             f'<span class="wpk">Whitepaper</span><span class="wpt">{esc(w["title"])}</span>'
             f'<span class="wpm">{esc(w["pages"])} pages · {w["date_obj"]:%B %Y}</span><span class="wpa">Kamlesh Bhagatkar</span></a>')
@@ -597,7 +597,7 @@ for w in WPS:
 
 def video_card(d, t, vid):
     return (f'<article class="vcard"><button type="button" class="vplay" data-id="{vid}" aria-label="Play video: {esc(t)}">'
-            f'<img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="vbtn" aria-hidden="true"></span></button>'
+            f'<img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt="{esc(t)}" width="480" height="360" loading="lazy"><span class="vbtn" aria-hidden="true"></span></button>'
             f'<div class="vbody"><span class="tag">{nice(datetime.date.fromisoformat(d))}</span><h3>{esc(t)}</h3>'
             f'<a class="more" href="https://www.youtube.com/watch?v={vid}" rel="noopener">Watch on YouTube →</a></div></article>')
 
@@ -789,7 +789,7 @@ write_if_changed(SITE / "about/index.html", f"""<!doctype html>
 </div></nav>
 <header class="article-head"><div class="wrap">
   <p class="art-meta"><span class="tag-pill">About</span> Nagpur · Bharat</p>
-  <h1>Kamlesh Bhagatkar</h1>
+  <h1>About Kamlesh Bhagatkar</h1>
   <p class="by">Politician, Author &amp; Geopolitical Analyst</p>
 </div></header>
 <main><article class="prose">

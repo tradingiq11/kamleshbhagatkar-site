@@ -3,6 +3,7 @@ title: Watching the World from the Centre of India
 date: 2026-11-09
 category: Geopolitics
 essay: yes
+description: Why geopolitics matters to anyone who runs a business, buys petrol or has a child in the army: watching the world from Nagpur, the centre of India.
 summary: Why geopolitics matters to anyone who runs a business, buys petrol or has a child in the army.
 image: images/kamlesh-bhagatkar-reading.jpg
 image_position: 50% 35%

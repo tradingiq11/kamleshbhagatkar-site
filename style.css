@@ -142,7 +142,7 @@ h3{font:600 24px/1.25 var(--cond);letter-spacing:.02em;margin:0 0 6px}
 .card h3 a,.card h2 a{color:var(--text);text-decoration:none}
 .card h3 a:hover,.card h2 a:hover{color:var(--red)}
 .card p{font-size:16px;color:var(--muted);flex:1;margin:6px 0 16px}
-.more{font:600 13px var(--cond);letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.more{font:600 13px var(--cond);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;display:inline-block;padding:6px 0}
 
 /* ---------- about / media ---------- */
 .two{display:grid;grid-template-columns:1.25fr 1fr;gap:56px}
@@ -161,7 +161,7 @@ h3{font:600 24px/1.25 var(--cond);letter-spacing:.02em;margin:0 0 6px}
 .contact p{color:#cfc8b9}
 footer{background:#0b0c0e;color:#8f8a7f;font-size:14px;padding:26px 0}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-footer a{color:#cfc8b8;text-decoration:none}
+footer a{color:#cfc8b8;text-decoration:none;display:inline-block;padding:4px 0}
 footer a:hover{color:#fff}
 
 /* ---------- scroll reveal (only when JS runs) ---------- */
