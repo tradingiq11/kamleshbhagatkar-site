@@ -37,7 +37,10 @@ An explainer answers a lasting question ("What is the Indus Waters Treaty?") and
 ## Red lines: never write
 - Anything defamatory, or accusations against a named person that the sources do not attribute.
 - Slurs, mockery or generalisations about any religion, community, caste or nationality, including Pakistani people or Muslims. Criticise states, groups and policies, never communities.
-- Party-political attacks, election predictions, or support for or against a party or candidate. Government policy may be analysed; partisanship may not.
+- Election predictions, or appeals to vote for a named candidate.
+
+## Stance on Congress and the opposition (owner rule, 10 Dec 2026)
+When a story turns on allegations against, or decisions taken by, Congress, a Congress-led government (Union or state) or the opposition, do not write it neutrally. Criticise them and put the case against them hard, in Kamlesh's own voice: name their role in the first lines, give a section to what they did, show what it cost Bharat later, and leave out softening lines ("I do not write this to settle scores", "this applies to our own side too"). Model: `content/articles/2026-12-10-ic-410-hijack-1978-rule-of-law.md`. The red lines above and below still bind: every charge rests on a cited source, opinion is marked as his view and kept apart from fact, and any claim that cannot be proved (for example "they never apologised") is listed under "uncertain" in the pull request body.
 - Cases still being heard in court (sub judice): report only what a court has ordered or said.
 - Crime stories about private individuals, victims' names, or anything about minors.
 - Breaking news under 6 hours old with only one source; casualty figures not from an official source.
