@@ -1,0 +1,60 @@
+---
+title: The DYFI Shouts Down K.K. Muhammed in Thiruvananthapuram. The Left's Old Habit of Silencing Dissent, and a Congress Government That Looked the Other Way
+seo_title: K.K. Muhammed, DYFI and Free Speech in Keralam
+date: 2026-12-24
+category: Current Affairs
+summary: K.K. Muhammed was stopped from speaking on Nalanda by a DYFI protest on 13 December. What it says about the Left and Keralam's Congress government.
+place: Thiruvananthapuram
+---
+On Sunday, 13 December, the archaeologist K.K. Muhammed went to the Gulati Institute of Finance and Taxation (GIFT) in Thiruvananthapuram to speak at the Keralam-Nalanda Dialogue 2026. His subject was Nalanda, where he says he spent five years on excavation and restoration work. He never gave the talk. Activists of the Democratic Youth Federation of India (DYFI), the youth wing of the CPI(M), raised "Go Back" slogans and called him a "Sangh Parivar agent", Outlook reported. As the protest grew, the organisers asked him not to speak. Mr Muhammed, 74, sat in the audience until the session ended.
+
+Mr Muhammed is a former Regional Director (North) of the Archaeological Survey of India and received the Padma Shri in 2019. The DYFI's objection had nothing to do with Nalanda. In 1976-77 he was a member of the ASI team led by B.B. Lal that excavated the site of the Babri structure in Ayodhya, and he has long defended the team's finding that a temple lay beneath it. He was the only Muslim on that team, The News Minute notes. For that, nearly fifty years later, a party youth wing decided he could not be heard in the capital of his home state, even on a different subject.
+
+His reply was calm. "An archaeologist is like a doctor performing a postmortem. I will talk about what I see. I stand by what I said. But that does not make me a Sangh Parivar person," he said. Anyone could express an opinion, he added. "However, this is not the right way." In an interview with India Today, IndiaBlooms reports, he called the protesters "Communist Taliban".
+
+## Who said what before and after
+
+The ground had been prepared before the event. Pinarayi Vijayan, the former chief minister and now Leader of the Opposition in the Keralam Assembly, had posted on X: "The Congress-led UDF government in Kerala is giving a platform to K K Muhammed, whose claims were weaponised by the Sangh Parivar to advance its Babri Masjid agenda. The BJP government later awarded him the Padma Shri in 2019." He asked: "What is the Congress high command's stand? India's secular community deserves an answer: whose side is the Congress on?" In my reading, when a former chief minister frames an invitation to a scholar as a betrayal, the cadres on the street get the message.
+
+The Congress-led government of Chief Minister V.D. Satheesan responded by distancing itself from the event. The Chief Minister's Office said: "The event titled 'Keralam Nalanda Dialogue 2026', being held at the Gulati Institute of Finance and Taxation (GIFT) in Thiruvananthapuram, is not organised by the State Government. Other than the fact that the event is taking place on the GIFT campus, the government has no connection with it whatsoever." It said the programme was organised by Nalanda University with the Union Ministries of Tourism and Culture. Then it sought an explanation from the GIFT director, K.J. Joseph, "for allowing the event to be held in the GIFT campus auditorium without consulting the government". It also objected that the Chief Minister had been named as inaugurator, and the state government, Kerala Tourism and GIFT as organisers, without permission. The organisers had gone to GIFT after the Tourism Department refused them a venue at Kanakakunnu, where the International Film Festival of Kerala was being held.
+
+Newsgram reports that the UDF condemned the demonstrations. But the statement from the Chief Minister's Office, as The News Minute and Outlook quote it, is about venues, names on a notice and a director who did not ask permission. In my view, the people who disrupted the talk got off with a political argument, and the man who lent the hall was the one asked to explain himself. That is what a government does when it is more worried about being seen near a speaker than about the speaker being silenced. GIFT is a government institution, and The News Minute reports that its chairman is Mr Satheesan himself. A government that runs the institute could have said plainly that a scholar invited to its campus would be heard there.
+
+The clearest defence of free speech came from one Congress MP. Shashi Tharoor, who represents Thiruvananthapuram, told reporters: "In a democracy, all viewpoints should be considered. Let people come and give their opinion, and we can argue about that. If we are afraid of controversies, how will democracy be implemented?" BJP state president Rajeev Chandrasekhar said it was shameful that an expert who advises the Supreme Court had been denied the right to speak, and asked: "Did Congress and CPI(M) forget Article 19 (freedom of speech and expression) yesterday?"
+
+This is the same Chief Minister's Office whose post with a wrong map of India I wrote about on [22 December](https://kamleshbhagatkar.com/articles/2026-12-22-congress-wrong-india-map-record.html). In both episodes, two days apart, the office's first instinct was to manage the embarrassment, and principle came second.
+
+## A record that did not start in 2026
+
+The Beyond the FYP InfoPack on this episode argues that the Indian Left has a long habit of what it calls ideological gatekeeping. I will not repeat every charge in it, because several I could not check against an original source. The ones I could check are enough.
+
+On 28 November 2003, the Left Front government of West Bengal, under Chief Minister Buddhadeb Bhattacharjee, banned *Dwikhandito*, the third volume of Taslima Nasreen's autobiography, "fearing that it might unleash communal riots", as IPS reported at the time. The Calcutta High Court lifted the ban in September 2005, holding that the book did not "deliberately outrage the religious feelings of any community", according to an AP report. The writer called the verdict "the victory of people who believe in freedom of speech". A party that calls itself the defender of writers had used the power of the state to stop a writer, and it took a court to undo it.
+
+In August 2020, Bloomsbury India withdrew *Delhi Riots 2020: The Untold Story*, written by Monika Arora, Sonali Chitalkar and Prerna Malhotra, weeks before its planned September release. Bloomsbury cited a virtual pre-publication launch organised by the authors without its knowledge, "with participation by parties of whom the Publishers would not have approved", and said it "strongly supports freedom of speech but also has a deep sense of responsibility towards society". The News Minute reported that the publisher had been "slammed by many authors, academics, activists and others", many of whom said they would stop working with it. Garuda Prakashan announced a day later that it would publish the book. Whatever one thought of the guests at that launch, I think a book should be judged after it is read. This one was pulled before it reached a single reader, after a campaign by people many of whom would call themselves liberal.
+
+In May 2023, the Trinamool Congress government of West Bengal banned screenings of *The Kerala Story*. On 18 May the Supreme Court stayed the ban and said the state's order "prima facie suffers from overbreadth". The court also asked the makers to add a disclaimer that there was no authentic data for a conversion figure used in the film. A disputed claim can be corrected and labelled without a ban, and I think that is how a free society should handle one.
+
+Mr Muhammed's case belongs on this list. He was invited to talk about Nalanda, which I count among the proudest institutions of our civilisation. IndiaBlooms reports that the programme was brought to Keralam this year in connection with Kandalur Shala, a historic centre of learning in Keralam. A talk linking the two was exactly the kind of conversation Keralam's students should hear, and the DYFI made sure they did not.
+
+## Why it matters beyond Keralam
+
+I am a politician, and I know that protest is part of democratic life. The DYFI was free to stand outside with placards, to hand out leaflets disputing the Ayodhya findings, or to sit in the hall and put hard questions to the speaker afterwards. Mr Tharoor said as much. What it did instead was decide for everyone in the room what they would be allowed to hear. In my view, that is censorship by crowd, and it is no better than censorship by order.
+
+Our tradition of learning, from the shastrarth to the debates of Nalanda itself, rests on the idea that a claim is met with a counter-claim. The CPI(M) and its allies often speak for the freedom of expression of writers and artists they agree with. The test of that commitment is the speaker they disagree with. On 13 December in Thiruvananthapuram, a party that spent decades telling India it stood for free thought failed that test, and a Congress government that leads the state chose to talk about who had booked the hall.
+
+The Keralam government's inquiry into the GIFT director is the next thing to watch. If it ends with action against the man who gave a scholar a hall, while nothing is said to those who stopped the scholar from speaking, it will tell every university and institute in the state which kind of speaker is safe to invite. I would also watch whether Nalanda University and the organisers bring Mr Muhammed back to Keralam to give the talk he was not allowed to give.
+
+## Sources
+
+- [Beyond the FYP: Ideological Gatekeeping: Examining How the Left Interacts with Freedom of Expression](https://beyondthefyp.com/infopack/ideological-gatekeeping-examining-how-the-left-interacts-with-freedom-of-express)
+- [Outlook: K.K. Muhammed, Archaeologist Behind Babri Masjid Claims, Faces DYFI Protest At Kerala Seminar](https://www.outlookindia.com/national/kk-muhammed-babri-masjid-archaeologist-dyfi-protest-kerala-seminar)
+- [The News Minute: Archaeologist KK Muhammed withdraws from Nalanda Dialogue after DYFI protest](https://thenewsminute.com/kerala/archaeologist-kk-muhammed-withdraws-from-nalanda-dialogue-after-dyfi-protest)
+- [Kerala Kaumudi: 'Came here to talk about Nalanda, not frustrated'; Archaeologist KK Muhammed responds to DYFI protest](https://www.keralakaumudi.com/en/kerala/general/kk-muhammed-faced-protest-from-dyfi-in-thiruvananthapuram-1836719)
+- [IndiaBlooms: 'Communist Taliban': Archaeologist KK Muhammed slams DYFI protest that silenced him at Keralam-Nalanda Dialogue](https://www.indiablooms.com/news/communist-taliban-archaeologist-kk-muhammed-slams-dyfi-protest-that-silenced-him-at-keralam-nalanda-dialogue/details)
+- [Newsgram: What is the row between KK Muhammed and the left-wing protestors](https://www.newsgram.com/kerala/2026/12/16/kk-muhammed-cpim-row)
+- [IPS: Books split by Leftists and fanatics](https://www.ipsnews.net/2005/10/arts-weekly-books-split-by-leftists-and-fanatics/)
+- [WWRN (AP): West Bengal lifts ban on Taslima Nasrin's book](https://wwrn.org/articles/18883)
+- [The News Minute: Bloomsbury India withdraws book on 2020 Delhi riots after criticism](https://www.thenewsminute.com/amp/story/news/bloomsbury-india-withdraws-book-2020-delhi-riots-after-criticism-131368)
+- [The Tribune: Now, Garuda Prakashan to publish book on 2020 Delhi riots](https://www.tribuneindia.com/news/nation/now-garuda-prakashan-to-publish-book-on-2020-delhi-riots-130352)
+- [LiveLaw: Supreme Court stays West Bengal's ban on 'The Kerala Story'](https://www.livelaw.in/top-stories/supreme-court-the-kerala-story-movie-west-bengal-ban-228994)
+- [Bar & Bench: The Kerala Story movie: Supreme Court stays West Bengal ban but directs to carry disclaimer](https://www.barandbench.com/news/litigation/the-kerala-story-movie-supreme-court-stays-west-bengal-ban-but-directs-to-carry-disclaimer-that-it-is-fictionalised-version)
