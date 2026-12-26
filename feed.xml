@@ -2,9 +2,15 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
   <title>Kamlesh Bhagatkar: articles</title><link>https://kamleshbhagatkar.com/</link>
   <atom:link href="https://kamleshbhagatkar.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 25 Dec 2026 07:00:00 +0530</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 07:00:00 +0530</lastBuildDate>
   <description>Geopolitics and current affairs from Nagpur, by politician, author and geopolitical analyst Kamlesh Bhagatkar.</description>
   <language>en-in</language>
+  <item><title>The UN Could Not Choose a Secretary-General, So It Appointed a Caretaker. Why India Says This Proves the Security Council Must Change</title><link>https://kamleshbhagatkar.com/articles/2026-12-26-un-caretaker-secretary-general-india-reform.html</link><guid>https://kamleshbhagatkar.com/articles/2026-12-26-un-caretaker-secretary-general-india-reform.html</guid>
+    <pubDate>Sat, 26 Dec 2026 07:00:00 +0530</pubDate>
+    <category>Geopolitics</category><description>UN caretaker Secretary-General Catherine Pollard takes charge on 1 January after the Security Council failed to pick a successor. India seeks reform.</description></item>
+  <item><title>A Private Company Will Build India&#x27;s AMCA Stealth Fighter Prototypes. Why the Bharat Forge Win Matters, and What Must Come Next</title><link>https://kamleshbhagatkar.com/articles/2026-12-26-amca-stealth-fighter-bharat-forge-private.html</link><guid>https://kamleshbhagatkar.com/articles/2026-12-26-amca-stealth-fighter-bharat-forge-private.html</guid>
+    <pubDate>Sat, 26 Dec 2026 07:00:00 +0530</pubDate>
+    <category>Current Affairs</category><description>AMCA stealth fighter: a Bharat Forge-led group will build India&#x27;s first prototypes in a Rs 15,000 crore programme. HAL is out. Why it matters.</description></item>
   <item><title>Two Indian Seafarers Missing After a Tanker Is Hit off Oman. What the MT Al Tarf Attack Asks of New Delhi</title><link>https://kamleshbhagatkar.com/articles/2026-12-25-oman-tanker-attack-indian-crew-missing.html</link><guid>https://kamleshbhagatkar.com/articles/2026-12-25-oman-tanker-attack-indian-crew-missing.html</guid>
     <pubDate>Fri, 25 Dec 2026 07:00:00 +0530</pubDate>
     <category>Geopolitics</category><description>Oman tanker attack: MT Al Tarf, carrying 13 Indian crew, was hit off Shinas. Two Indians are missing, our second such loss in nine days.</description></item>
@@ -89,10 +95,4 @@
   <item><title>India and Kenya Sign an Extradition Treaty. What It Adds to the Partnership</title><link>https://kamleshbhagatkar.com/articles/2026-12-09-india-kenya-extradition-treaty.html</link><guid>https://kamleshbhagatkar.com/articles/2026-12-09-india-kenya-extradition-treaty.html</guid>
     <pubDate>Wed, 09 Dec 2026 07:00:00 +0530</pubDate>
     <category>Geopolitics</category><description>India Kenya extradition treaty signed in New Delhi on 8 December, as Kenya joins the Solar and Big Cat alliances. What it means for Bharat.</description></item>
-  <item><title>India&#x27;s Indigenous GPU: The Minister Sees a Roadmap, and IIT Delhi Students Have Built a Micro-GPU</title><link>https://kamleshbhagatkar.com/articles/2026-12-09-iit-delhi-micro-gpu-india-roadmap.html</link><guid>https://kamleshbhagatkar.com/articles/2026-12-09-iit-delhi-micro-gpu-india-roadmap.html</guid>
-    <pubDate>Wed, 09 Dec 2026 07:00:00 +0530</pubDate>
-    <category>Current Affairs</category><description>India&#x27;s indigenous GPU: Vaishnaw says the path is visible. IIT Delhi students have a working micro-GPU design that now needs silicon and a first buyer.</description></item>
-  <item><title>Delhi&#x27;s Cleanest November Since 2015: Farm Fires Are Down 90%, but the Wind Helped Too</title><link>https://kamleshbhagatkar.com/articles/2026-12-09-delhi-cleanest-november-farm-fires.html</link><guid>https://kamleshbhagatkar.com/articles/2026-12-09-delhi-cleanest-november-farm-fires.html</guid>
-    <pubDate>Wed, 09 Dec 2026 07:00:00 +0530</pubDate>
-    <category>Current Affairs</category><description>Delhi air quality: November averaged an AQI of 299, the best since 2015. Farm fires are down 90% since 2021, but the wind helped too.</description></item>
 </channel></rss>
