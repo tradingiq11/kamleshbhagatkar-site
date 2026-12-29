@@ -2,13 +2,14 @@
 title: The India-US Trade Deal: What Is on the Table and Where It Stands
 seo_title: India-US trade deal: what is on the table, where it stands
 date: 2026-11-28
+updated: 2026-12-30
 category: Geopolitics
-summary: The India-US trade deal has had an agreed framework since 7 February 2026 but no signed text. What each side wants and where tariffs stand.
+summary: The India-US interim trade deal was substantially concluded on 14 December 2026 but its text is unsigned. What each side wants and where tariffs stand.
 countries: USA
 ---
-The India-US trade deal is a Bilateral Trade Agreement (BTA) that the two governments have been negotiating in stages since February 2025. The first stage, called the interim agreement, has had an agreed framework since 7 February 2026. As of 28 November 2026 its legal text has not been signed, and the American tariff it was built on has been replaced twice.
+The India-US trade deal is a Bilateral Trade Agreement (BTA) that the two governments have been negotiating in stages since February 2025. The first stage, called the interim agreement, had a framework by 7 February 2026, and on 14 December 2026 the two governments announced its "substantial conclusion" in Miami. What was signed that day was a joint statement. The final text of the agreement is still to be signed, and the 17% American tariff linked to it is not yet in force.
 
-I think India has bargained sensibly so far. As I read it, New Delhi has kept its sensitive farm and dairy products out and has held back from signing until the American tariff structure is settled.
+I think India has bargained sensibly so far. As I read it, New Delhi has kept its sensitive farm and dairy products out and won better terms for labour-intensive exports, while the hardest question, the final tariff rate, is still in Washington's hands.
 
 ## What is being negotiated, and who negotiates it?
 
@@ -27,6 +28,7 @@ The same leaders' statement of 13 February 2025 set a goal called "Mission 500",
 - Indian negotiators were in Washington from 20 to 23 April 2026, and Mr Greer came to New Delhi from 22 to 24 June 2026.
 - On 24 July 2026, when the surcharge expired, USTR imposed tariffs on 60 economies under Section 301 over forced-labour import rules. India is in the 10% group. PTI reports that the duty is over and above normal rates.
 - On 25 November 2026 USTR proposed tariffs of up to 25% on Indian goods in a second Section 301 case, on "structural excess capacity", and said it would consider 17% if India signs an agreement. I wrote about that in [The US Proposes a 25% Tariff on India Over "Excess Capacity"](https://kamleshbhagatkar.com/articles/2026-11-26-us-section-301-tariff-india-excess-capacity.html).
+- On 14 December 2026, on the sidelines of the G20 summit in Miami, Mr Goyal and Mr Greer signed a joint statement as Mr Modi and Mr Trump looked on. It says the two countries "have reached substantial conclusion in the negotiations for an Interim Bilateral Trade Agreement" and will now begin the internal processes to prepare it "for signature and entry into force".
 
 ## How big is India-US trade, and what does each side sell?
 
@@ -42,7 +44,7 @@ Under the framework of 7 February 2026, India is to "eliminate or reduce tariffs
 
 Washington also wants non-tariff barriers removed. India agreed to address barriers to American medical devices and farm products, and to end restrictive import licensing for information and communication technology goods.
 
-Then there are purchases. The statement says India "intends to purchase $500 billion of U.S. energy products, aircraft and aircraft parts, precious metals, technology products, and coking coal over the next 5 years". Digital trade rules are left for the full BTA. On defence, the order of 6 February 2026 records that India had committed to a framework to expand defence cooperation over the next 10 years.
+Then there are purchases. The statement says India "intends to purchase $500 billion of U.S. energy products, aircraft and aircraft parts, precious metals, technology products, and coking coal over the next 5 years". The two sides describe that figure differently. On 14 December 2026 Mr Greer said India had "committed to purchase" the goods. India's Commerce Ministry says it "intends to purchase, subject to availability, technical feasibility and commercial terms", and Mr Goyal said, as The Wire reported: "There's no clawback. There's no legal binding." Digital trade rules are left for the full BTA. On defence, the order of 6 February 2026 records that India had committed to a framework to expand defence cooperation over the next 10 years.
 
 ## What does India want?
 
@@ -51,6 +53,8 @@ The first demand is a lower American tariff than competitors pay. On 12 November
 The 18% rate in the framework was to cover textiles and apparel, leather and footwear, plastic and rubber, organic chemicals and artisanal products, which are our labour-intensive exports. On conclusion of the interim agreement, the reciprocal tariff was to go altogether on generic pharmaceuticals, gems and diamonds, and aircraft parts.
 
 Steel and aluminium duties come under a separate law, Section 232. ThePrint reported that they were raised to 50% in 2025 and survived the court ruling. The framework removes them only for certain aircraft and aircraft parts, and gives India a preferential quota for automotive parts.
+
+The Commerce Ministry's account of the December 2026 outcome keeps those points. It says labour-intensive exports worth about USD 30 billion will get "advantageous tariffs", that textiles made with American raw material will have a duty-free mechanism, and that generic drugs and pharmaceutical ingredients keep tariff-free access. PTI reported that more than 1,850 product categories, worth USD 16 billion in exports, are expected to escape the additional 17%. I went through the gains in [The India-US Interim Trade Deal Is Agreed in Miami](https://kamleshbhagatkar.com/articles/2026-12-16-india-us-interim-trade-deal-miami.html).
 
 CRS notes that Indian leaders have also raised American temporary visa and Social Security tax policies that affect Indians working in the United States. The framework says nothing on either.
 
@@ -62,7 +66,9 @@ On 7 August 2025, the day after the second tariff order, Prime Minister Modi sai
 
 On 7 February 2026 Mr Goyal said agricultural and dairy products that India produces adequately, including maize, wheat, rice, sugar, soybean and poultry, had been kept outside tariff concessions. In March 2026 he added, as The Tribune reported, that there would be "no GM products".
 
-I think the line is right. The opening India has given is in animal feed, nuts, fruit and soybean oil, and the fine print on those is what I would read first when the legal text appears.
+The line held in December. The Commerce Ministry says India has safeguarded "dairy, meat, poultry, genetically modified foods, maize, cereals, millets, fuel ethanol and tobacco".
+
+I think the line is right. The February framework did offer an opening in animal feed, nuts, fruit and soybean oil, and the fine print on those is what I would read first when the legal text appears.
 
 ## What have the tariffs done to Indian exports?
 
@@ -74,11 +80,15 @@ As I read it, the damage was less than many feared, but the totals hide the pain
 
 ## Where do things stand, and what should we watch?
 
-As of 28 November 2026 the interim agreement is unsigned. Mr Agrawal gave the reason on 15 October 2026: "The deal has to be signed when the overall tariff structure is getting formalised." On 25 November 2026 the Commerce Ministry rejected the excess-capacity charge and said it remains committed to an early conclusion of the BTA.
+The negotiations on the interim agreement are substantially complete, but the final text has not been signed or published. The Commerce Ministry says entry into force "will take effect only upon signing of the final text and completion of domestic legal procedures". Commerce Secretary Rajesh Agrawal indicated that this could take two to three months, PTI reported in mid-December 2026.
 
-The framework has a clause for this situation: if either country changes the agreed tariffs, the other "may modify its commitments". I think India should use it. Our offer on industrial goods and farm products was made against 18%, with zero duty on medicines and gems. If the final American rate is 17% plus a forced-labour duty, the offer should be weighed again.
+The joint statement names no tariff rate. The 17% figure comes from USTR's excess-capacity case, where the notice of 3 December 2026 proposes up to 25% on Indian goods and asks whether that should be adjusted to 17% if India reaches an agreement that answers its findings. Mr Goyal said the 17% would be "in addition to the MFN tariffs", the normal duties every exporter pays, The Wire reported.
 
-The law firm Holland & Knight reports a senior US official saying more agreements could be finalised at the G20 summit in Miami on 14 and 15 December 2026. After that, comments on the proposed tariff are due by 5 January 2027 and hearings begin on 25 January 2027. India's other large negotiation, [the India-EU free trade agreement](https://kamleshbhagatkar.com/articles/india-eu-free-trade-agreement-explained.html), is further along. I think that gives our negotiators room to wait for a fair text.
+Until then, Indian goods that are not exempt pay the 10% forced-labour duty on top of normal rates. USTR's notice describes the proposed 25% as "net of existing Section 301 tariffs", which suggests that the 10% would be counted within the new rate. It does not say in terms how the two would work together at 17%, and I would want that in writing.
+
+The framework had a safeguard for a change of this kind, and the ministry says the December agreement has one too: either side may "rebalance in the event of a tariff modification by the other". I think India should be ready to use it. Our offer on industrial goods and farm products was first made against 18%. If the final American burden comes out higher than that, the offer should be weighed again.
+
+Comments on the proposed tariff are due by 5 January 2027 and hearings begin on 25 January 2027. After that, the things to watch are USTR's final decision, the published tariff schedule and the signing itself. India's other large negotiation, [the India-EU free trade agreement](https://kamleshbhagatkar.com/articles/india-eu-free-trade-agreement-explained.html), was signed on 16 December 2026. I think that gives our negotiators room to insist on a fair text.
 
 ## Sources
 
@@ -108,4 +118,9 @@ The law firm Holland & Knight reports a senior US official saying more agreement
 - [All India Radio: India's merchandise exports to US touch 51 billion dollars during April-September 2026](https://newsonair.gov.in/indias-merchandise-exports-to-us-touch-51-billion-dollars-during-april-september-2026/)
 - [Times of Oman (ANI): India's exports to US rise 11%, imports jump 26% amid ongoing trade talks](https://timesofoman.com/article/178031-indias-exports-to-us-rise-11-imports-jump-26-amid-ongoing-trade-talks)
 - [ThePrint (PTI): USTR report: India committed to early conclusion of US trade pact; rejects excess capacity charge](https://theprint.in/economy/ustr-report-india-committed-to-early-conclusion-of-us-trade-pact-rejects-excess-capacity-charge/3109261/)
-- [Holland & Knight: USTR Proposes Tariffs Following 14 Section 301 Manufacturing Excess Capacity Investigations](https://www.hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301)
+- [USTR: Joint Statement on an Interim Bilateral Trade Agreement between the United States and India (14 December 2026)](https://ustr.gov/sites/default/files/files/Press/Releases/2026/JS%20on%20Interim%20BTA%2012.14.2026.pdf)
+- [USTR: Ambassador Greer Issues Statement on the U.S.-India Bilateral Trade Agreement](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement)
+- [PIB, Ministry of Commerce and Industry: India-United States Interim Bilateral Trade Agreement](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349658)
+- [Federal Register: Notice of Determination and Request for Comments, Section 301 Investigation of India, Structural Excess Capacity (3 December 2026)](https://www.federalregister.gov/documents/2026/12/03/2026-24550/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301)
+- [Kashmir Vision (PTI): India, US substantially conclude interim trade pact](https://kashmirvision.in/2026/12/16/india-us-substantially-conclude-interim-trade-pact/)
+- [The Wire: Modi, Trump Announce 'Substantial Conclusion' of Interim Trade Agreement Talks](https://m.thewire.in/article/trade/modi-trump-announce-substantial-conclusion-of-interim-trade-agreement-talks)
