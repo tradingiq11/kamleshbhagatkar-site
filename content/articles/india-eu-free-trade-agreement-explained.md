@@ -2,11 +2,12 @@
 title: The India-EU Free Trade Agreement: What Is in It and Where It Stands
 seo_title: India-EU free trade agreement: what is in it, what remains
 date: 2026-11-28
+updated: 2026-12-30
 category: Geopolitics
-summary: The India-EU free trade agreement was concluded on 27 January 2026 but is not yet signed or in force. What it contains and what remains.
+summary: The India-EU free trade agreement was signed on 16 December 2026 but is not yet in force. What it contains and what remains to be done.
 countries: EU
 ---
-The India-EU free trade agreement is a treaty between India and the 27-member European Union that removes or cuts tariffs on most goods traded between them and sets rules for services, customs and digital trade. Negotiations were concluded in New Delhi on 27 January 2026. As of 28 November 2026 it has not been signed and is not in force; officials have told ANI and PTI that the signing is likely in Brussels on 16 December 2026.
+The India-EU free trade agreement is a treaty between India and the 27-member European Union that removes or cuts tariffs on most goods traded between them and sets rules for services, customs and digital trade. Negotiations were concluded in New Delhi on 27 January 2026 and the agreement was signed in Brussels on 16 December 2026. It is not in force yet: the European Parliament must give its consent and India must finish its own procedures.
 
 My own view, which I explain below, is that Bharat has struck a good bargain on tariffs and an unfinished one on Europe's green rules.
 
@@ -18,7 +19,7 @@ The Council authorised the Commission to negotiate with India in 2007. A first p
 
 On 28 February 2025 Prime Minister Narendra Modi and Commission President Ursula von der Leyen agreed to speed up. The 14th and last formal round was held in October 2025. The two leaders announced the conclusion at the 16th India-EU Summit in New Delhi on 27 January 2026.
 
-Concluded does not mean signed. The text then went through legal revision, and on 11 September 2026 the Commission sent the Council its proposals for signature and conclusion.
+The text then went through legal revision, and on 11 September 2026 the Commission sent the Council its proposals for signature and conclusion. The Council authorised signature on 9 December 2026, Business Upturn reported. A week later, on 16 December, Commerce and Industry Minister Piyush Goyal and EU Trade Commissioner Maroš Šefčovič signed the agreement in Brussels, in the presence of Mr Modi, Ms von der Leyen and European Council President António Costa.
 
 ## What does it do to tariffs on goods?
 
@@ -48,11 +49,13 @@ They are separate agreements and neither is finished. The Investment Protection 
 
 The summit statement of 27 January 2026 asked the teams to complete both "at the earliest opportunity". At the seventh Strategic Partnership Review in New Delhi on 9 November 2026, the two sides agreed to continue working towards concluding them, IANS reported from the joint press release. I wrote about that meeting in [India and the EU Clear the Desk Before Brussels](https://kamleshbhagatkar.com/articles/2026-11-09-india-eu-review-before-brussels.html).
 
+Neither was ready for the signing on 16 December 2026. Business Upturn reports that taxation and the arbitration mechanism have been the sticking points on investment. Mr Goyal said in Brussels that the investment protection agreement "is at the final stages of negotiations", ThePrint (PTI) reported. On geographical indications, he said India was finalising changes to its own laws.
+
 ## How were the hard issues handled?
 
 The Carbon Border Adjustment Mechanism (CBAM), the EU's carbon charge on certain imports, stays as it is. Argus reported the Commission's chief spokesperson, Paula Pinho, saying on 27 January 2026: "There is no commitment on the part of the EU to change our obligations with regard to the carbon border adjustment mechanism (CBAM), or grant India more favourable treatment."
 
-What India got, according to the Commerce Ministry, is "a forward-looking most-favoured nation assurance extending flexibilities if any granted to third countries under the regulation", technical cooperation on recognising carbon prices and verifiers, and financial support. The Commission says EUR 500 million in EU support over two years is envisaged for India's emission cuts.
+What India got, according to the Commerce Ministry, is "a forward-looking most-favoured nation assurance extending flexibilities if any granted to third countries under the regulation", technical cooperation on recognising carbon prices and verifiers, and financial support. The Commission says EUR 500 million in EU support over two years is envisaged for India's emission cuts. On the day of signing the leaders also announced a high-level dialogue on the mechanism, Business Upturn reported. Indian goods still have no exemption.
 
 On sustainability, the agreement has a trade and sustainable development chapter with commitments on forests, illegal logging, labour and climate. The two sides describe its teeth differently. The Commission calls the commitments "legally binding and enforceable through a dedicated consultation mechanism". India's FAQ says the chapter "does not take an adversarial approach" and is outside the usual dispute settlement, with consultations between governments ending at ministerial level. In the summaries published by both sides I found nothing that exempts Indian goods from the EU's deforestation law.
 
@@ -76,11 +79,13 @@ For farmers, the plain fact is that dairy and cereals are out. That matters in e
 
 ## Where do things stand, and what should we watch?
 
-The Commission lists the remaining steps in order: adoption by the Council, signature, the European Parliament's consent, and the Council's decision on conclusion. India must ratify too, and the Commission said on 11 September 2026 that Indian authorities were going through their own procedures in parallel.
+The agreement is signed but not in force. The Commission says it now requires the European Parliament's consent, after which the Council takes the decision on conclusion. The Council has already decided that the agreement can be applied provisionally, so the tariff cuts can begin once Parliament has consented and both sides have completed their internal procedures, according to Business Upturn's account of the Commission's questions and answers. India has its own approvals to complete.
 
-Commerce Secretary Rajesh Agrawal told ANI, "we hope to sign it in December 2026", and said of entry into force: "We are trying for the first quarter itself." In late October 2026 the Ministry of External Affairs said signing dates would be shared once finalised. Up to 28 November 2026 I had not found a Council announcement authorising signature, or an official confirmation of 16 December. I covered the run-up in [Modi and Merz Speak Before the India EU FTA Is Signed](https://kamleshbhagatkar.com/articles/2026-11-25-modi-merz-call-india-eu-fta.html), and the parallel talks with Washington in [Goyal Promises "One of the Best" US Trade Deals](https://kamleshbhagatkar.com/articles/2026-11-13-goyal-india-us-trade-deal.html).
+The dates on offer differ a little. Bernd Lange, who chairs the European Parliament's trade committee, told ANI on 15 December 2026: "I assume that we [the European Parliament] will have a final vote in April, perhaps in May next year." He expected the agreement to take effect around 1 June 2027. Mr Šefčovič spoke of bringing it into effect "by May", Daily Excelsior (PTI) reported. The Commission's stated aim is provisional application "around the summer of 2027". I would plan on the middle of 2027, and treat anything earlier as a bonus.
 
-Four things would change this page: the signing in Brussels, the date of the European Parliament's vote, India's ratification, and the first use of the CBAM assurance once the EU grants a flexibility to any other country.
+I covered the signing in [The India-EU Free Trade Agreement Is Signed in Brussels](https://kamleshbhagatkar.com/articles/2026-12-18-india-eu-fta-signed-brussels.html), and the parallel talks with Washington in my [explainer on the India-US trade deal](https://kamleshbhagatkar.com/articles/india-us-trade-deal-explained.html).
+
+Four things would change this page: the European Parliament's vote, the completion of India's procedures, a signed investment protection agreement, and the first use of the CBAM assurance once the EU grants a flexibility to any other country.
 
 ## Sources
 
@@ -97,6 +102,8 @@ Four things would change this page: the signing in Brussels, the date of the Eur
 - [Argus: EU-India FTA leaves CBAM untouched](https://www.argusmedia.com/en/news-and-insights/latest-market-news/2781007-eu-india-fta-leaves-cbam-untouched)
 - [CMS: EU-India FTA, commercial and tech contracting](https://cms.law/en/gbr/legal-updates/eu-india-fta-commercial-and-tech-contracting)
 - [Hi India (IANS): India and EU review FTA, investment pact, IMEC at Strategic Partnership meeting](https://hiindia.com/india-and-eu-review-fta-investment-pact-imec-at-strategic-partnership-meeting-ld/)
-- [ANI: India-EU FTA likely to be signed on December 16 during PM Modi's Europe visit: Officials](https://aninews.in/news/world/asia/india-eu-fta-likely-to-be-signed-during-pm-modis-europe-visit-in-december-official20261122214650/)
-- [Business Standard (PTI): India-EU free trade pact likely to be signed on Dec 16 in Brussels](https://www.business-standard.com/external-affairs-defence-security/news/india-eu-free-trade-pact-likely-to-be-signed-on-dec-16-in-brussels-126112200436_1.html)
-- [Times of Oman (ANI): EU chief confirms PM Modi's December visit to sign India-EU trade deal](https://timesofoman.com/article/178519-eu-chief-confirms-pm-modis-december-visit-to-sign-india-eu-trade-deal)
+- [European Commission: EU and India sign landmark Free Trade Agreement](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838)
+- [The Tribune (ANI): EU Parliament likely to vote on India-EU FTA in April-May 2027](https://www.tribuneindia.com/news/world/eu-parliament-likely-to-vote-on-india-eu-fta-in-april-may-2027-eu-official-says-agreement-may-come-into-force-on-june-1)
+- [Business Upturn: India-EU trade in 2026: signed in December, in force in 2027](https://businessupturn.com/trade-policy/india/india-eu-trade-2026-year-review-cbam-steel-quota-sanctions/)
+- [Daily Excelsior (PTI): EU Trade Commissioner Sefcovic says EU-India FTA builds bridges as Brussels eyes May entry into force of pact](https://www.dailyexcelsior.com/eu-trade-commissioner-sefcovic-says-eu-india-fta-builds-bridges-as-brussels-eyes-may-entry-into-force-of-pact)
+- [ThePrint (PTI): India, EU investment protection pact talks at advanced stage; decision may come soon: Goyal](https://theprint.in/economy/india-eu-investment-protection-pact-talks-at-advanced-stage-decision-may-come-soon-goyal/3128946/)
